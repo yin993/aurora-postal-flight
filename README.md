@@ -43,3 +43,9 @@ WebAudio (engine hum, wind, ring chime, stall warning, delivery fanfare).
 - `screenshots/` — real renders of the game
 
 MIT licensed. Original idea, art, sounds and names.
+
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/yin993/aurora-postal-flight/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/yin993/aurora-postal-flight/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+
+Entered on [make.fun](https://make.fun/bounty/best-flight-game-20261219-1200).
